@@ -3,7 +3,6 @@ import re
 
 from string import Template
 from openai import OpenAI
-from utils.prompt_template import major_vote_prompt
 
 
 def np_array_to_zwc_yitaf(origin_str: str):

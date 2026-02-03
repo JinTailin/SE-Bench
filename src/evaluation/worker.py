@@ -10,7 +10,6 @@ app = Flask(__name__)
 def run_code():
     code = request.json.get("code", "")
 
-    # 每次执行都放在独立目录
     task_id = str(uuid.uuid4())
     os.makedirs(task_id, exist_ok=True)
 
