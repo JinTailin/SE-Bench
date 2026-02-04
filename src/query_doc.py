@@ -11,7 +11,7 @@ argument_parser.add_argument("--num_workers", type=int, default=64, help="Max wo
 
 argument_parser.add_argument("--input_path", type=str, required=True, help="Path of query jsonl")
 argument_parser.add_argument("--output_path", type=str, required=True, help="Path of output jsonl")
-argument_parser.add_argument("--doc_path", type=str, required="../random_numpy_package_bk/results/all.jsonl", help="Path of doc jsonl")
+argument_parser.add_argument("--doc_path", type=str, required="../zwc/results/all.jsonl", help="Path of doc jsonl")
 
 argument_parser.add_argument("--model_name", type=str, default="llama")
 argument_parser.add_argument("--base_url", type=str, default=None, help="OpenAI base url")
